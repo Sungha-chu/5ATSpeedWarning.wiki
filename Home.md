@@ -1,1 +1,0 @@
-![](https://play-lh.googleusercontent.com/BAZ7h4kOZbAbH7dqkcPqd6dwXFBevYWu2xt2OJjyRK-5eqduXRB_WaCb1uBK4xlKelE=w2560-h1440-rw)
